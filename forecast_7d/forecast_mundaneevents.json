@@ -1,624 +1,10 @@
 {
-  "generated_utc": "2026-12-06T14:16:59Z",
+  "generated_utc": "2026-12-07T16:47:57Z",
   "window": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "days": 7
   },
   "weekly_aspects": [
-    {
-      "date": "2026-12-06",
-      "moon": {
-        "phase": "waning crescent",
-        "sign": "Scorpio"
-      },
-      "aspects": [
-        {
-          "body1": "jupiter",
-          "body2": "mars",
-          "aspect_name": "conjunction",
-          "family": "1st-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 0.0,
-          "angle_measured_deg": 6.772,
-          "orb_deg": 6.772,
-          "phase": "separating",
-          "out_of_sign": true,
-          "positions": {
-            "jupiter": {
-              "lon_deg": 146.57,
-              "sign": "Leo",
-              "speed_deg_per_day": 0.02
-            },
-            "mars": {
-              "lon_deg": 153.34,
-              "sign": "Virgo",
-              "speed_deg_per_day": 0.33
-            }
-          },
-          "importance_score": 0.161,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Jupiter ☌ Mars",
-            "subtitle": "Jupiter in Leo ☌ Mars in Virgo — orb 6.8° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "jupiter",
-          "body2": "mercury",
-          "aspect_name": "square",
-          "family": "4th-harmonic",
-          "vibe": "tension",
-          "ideal_angle_deg": 90.0,
-          "angle_measured_deg": 92.518,
-          "orb_deg": 2.518,
-          "phase": "separating",
-          "out_of_sign": false,
-          "positions": {
-            "jupiter": {
-              "lon_deg": 146.57,
-              "sign": "Leo",
-              "speed_deg_per_day": 0.02
-            },
-            "mercury": {
-              "lon_deg": 239.08,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 1.509
-            }
-          },
-          "importance_score": 0.595,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Jupiter □ Mercury",
-            "subtitle": "Jupiter in Leo □ Mercury in Scorpio — orb 2.5° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "jupiter",
-          "body2": "moon",
-          "aspect_name": "quintile",
-          "family": "5th-harmonic",
-          "vibe": "harmony",
-          "ideal_angle_deg": 72.0,
-          "angle_measured_deg": 73.572,
-          "orb_deg": 1.572,
-          "phase": "separating",
-          "out_of_sign": true,
-          "positions": {
-            "jupiter": {
-              "lon_deg": 146.57,
-              "sign": "Leo",
-              "speed_deg_per_day": 0.02
-            },
-            "moon": {
-              "lon_deg": 220.14,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 10.592
-            }
-          },
-          "importance_score": 0.246,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Jupiter quintile Moon",
-            "subtitle": "Jupiter in Leo quintile Moon in Scorpio — orb 1.6° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mars",
-          "body2": "mercury",
-          "aspect_name": "square",
-          "family": "4th-harmonic",
-          "vibe": "tension",
-          "ideal_angle_deg": 90.0,
-          "angle_measured_deg": 85.747,
-          "orb_deg": 4.253,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "mars": {
-              "lon_deg": 153.34,
-              "sign": "Virgo",
-              "speed_deg_per_day": 0.33
-            },
-            "mercury": {
-              "lon_deg": 239.08,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 1.509
-            }
-          },
-          "importance_score": 0.298,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mars □ Mercury",
-            "subtitle": "Mars in Virgo □ Mercury in Scorpio — orb 4.3° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mars",
-          "body2": "neptune",
-          "aspect_name": "quincunx",
-          "family": "12th-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 150.0,
-          "angle_measured_deg": 152.089,
-          "orb_deg": 2.089,
-          "phase": "separating",
-          "out_of_sign": true,
-          "positions": {
-            "mars": {
-              "lon_deg": 153.34,
-              "sign": "Virgo",
-              "speed_deg_per_day": 0.33
-            },
-            "neptune": {
-              "lon_deg": 1.25,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.004
-            }
-          },
-          "importance_score": 0.304,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mars quincunx Neptune",
-            "subtitle": "Mars in Virgo quincunx Neptune in Aries — orb 2.1° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mars",
-          "body2": "uranus",
-          "aspect_name": "square",
-          "family": "4th-harmonic",
-          "vibe": "tension",
-          "ideal_angle_deg": 90.0,
-          "angle_measured_deg": 90.46,
-          "orb_deg": 0.46,
-          "phase": "separating",
-          "out_of_sign": false,
-          "positions": {
-            "mars": {
-              "lon_deg": 153.34,
-              "sign": "Virgo",
-              "speed_deg_per_day": 0.33
-            },
-            "uranus": {
-              "lon_deg": 62.88,
-              "sign": "Gemini",
-              "speed_deg_per_day": -0.041
-            }
-          },
-          "importance_score": 0.923,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mars □ Uranus",
-            "subtitle": "Mars in Virgo □ Uranus in Gemini — orb 0.5° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mars",
-          "body2": "venus",
-          "aspect_name": "sextile",
-          "family": "6th-harmonic",
-          "vibe": "harmony",
-          "ideal_angle_deg": 60.0,
-          "angle_measured_deg": 57.371,
-          "orb_deg": 2.629,
-          "phase": "applying",
-          "out_of_sign": false,
-          "positions": {
-            "mars": {
-              "lon_deg": 153.34,
-              "sign": "Virgo",
-              "speed_deg_per_day": 0.33
-            },
-            "venus": {
-              "lon_deg": 210.71,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 0.663
-            }
-          },
-          "importance_score": 0.351,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mars ✶ Venus",
-            "subtitle": "Mars in Virgo ✶ Venus in Scorpio — orb 2.6° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mercury",
-          "body2": "neptune",
-          "aspect_name": "trine",
-          "family": "3rd-harmonic",
-          "vibe": "harmony",
-          "ideal_angle_deg": 120.0,
-          "angle_measured_deg": 122.164,
-          "orb_deg": 2.164,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "mercury": {
-              "lon_deg": 239.08,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 1.509
-            },
-            "neptune": {
-              "lon_deg": 1.25,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.004
-            }
-          },
-          "importance_score": 0.623,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mercury △ Neptune — Harmony Flow",
-            "subtitle": "Mercury in Scorpio △ Neptune in Aries — orb 2.2° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mercury",
-          "body2": "uranus",
-          "aspect_name": "opposition",
-          "family": "2nd-harmonic",
-          "vibe": "tension",
-          "ideal_angle_deg": 180.0,
-          "angle_measured_deg": 176.206,
-          "orb_deg": 3.794,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "mercury": {
-              "lon_deg": 239.08,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 1.509
-            },
-            "uranus": {
-              "lon_deg": 62.88,
-              "sign": "Gemini",
-              "speed_deg_per_day": -0.041
-            }
-          },
-          "importance_score": 0.513,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mercury ☍ Uranus",
-            "subtitle": "Mercury in Scorpio ☍ Uranus in Gemini — orb 3.8° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "mercury",
-          "body2": "venus",
-          "aspect_name": "semi-sextile",
-          "family": "12th-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 30.0,
-          "angle_measured_deg": 28.375,
-          "orb_deg": 1.625,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "mercury": {
-              "lon_deg": 239.08,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 1.509
-            },
-            "venus": {
-              "lon_deg": 210.71,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 0.663
-            }
-          },
-          "importance_score": 0.188,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Mercury ⚺ Venus",
-            "subtitle": "Mercury in Scorpio ⚺ Venus in Scorpio — orb 1.6° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "moon",
-          "body2": "saturn",
-          "aspect_name": "quincunx",
-          "family": "12th-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 150.0,
-          "angle_measured_deg": 147.437,
-          "orb_deg": 2.563,
-          "phase": "separating",
-          "out_of_sign": true,
-          "positions": {
-            "moon": {
-              "lon_deg": 220.14,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 10.592
-            },
-            "saturn": {
-              "lon_deg": 7.57,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.008
-            }
-          },
-          "importance_score": 0.168,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Moon quincunx Saturn",
-            "subtitle": "Moon in Scorpio quincunx Saturn in Aries — orb 2.6° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "neptune",
-          "body2": "saturn",
-          "aspect_name": "conjunction",
-          "family": "1st-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 0.0,
-          "angle_measured_deg": 6.327,
-          "orb_deg": 6.327,
-          "phase": "applying",
-          "out_of_sign": false,
-          "positions": {
-            "neptune": {
-              "lon_deg": 1.25,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.004
-            },
-            "saturn": {
-              "lon_deg": 7.57,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.008
-            }
-          },
-          "importance_score": 0.209,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Neptune ☌ Saturn",
-            "subtitle": "Neptune in Aries ☌ Saturn in Aries — orb 6.3° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "neptune",
-          "body2": "uranus",
-          "aspect_name": "sextile",
-          "family": "6th-harmonic",
-          "vibe": "harmony",
-          "ideal_angle_deg": 60.0,
-          "angle_measured_deg": 61.629,
-          "orb_deg": 1.629,
-          "phase": "applying",
-          "out_of_sign": false,
-          "positions": {
-            "neptune": {
-              "lon_deg": 1.25,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.004
-            },
-            "uranus": {
-              "lon_deg": 62.88,
-              "sign": "Gemini",
-              "speed_deg_per_day": -0.041
-            }
-          },
-          "importance_score": 0.563,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Neptune ✶ Uranus",
-            "subtitle": "Neptune in Aries ✶ Uranus in Gemini — orb 1.6° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "neptune",
-          "body2": "venus",
-          "aspect_name": "quincunx",
-          "family": "12th-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 150.0,
-          "angle_measured_deg": 150.54,
-          "orb_deg": 0.54,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "neptune": {
-              "lon_deg": 1.25,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.004
-            },
-            "venus": {
-              "lon_deg": 210.71,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 0.663
-            }
-          },
-          "importance_score": 0.8,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Neptune quincunx Venus",
-            "subtitle": "Neptune in Aries quincunx Venus in Scorpio — orb 0.5° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "saturn",
-          "body2": "sun",
-          "aspect_name": "trine",
-          "family": "3rd-harmonic",
-          "vibe": "harmony",
-          "ideal_angle_deg": 120.0,
-          "angle_measured_deg": 114.091,
-          "orb_deg": 5.909,
-          "phase": "separating",
-          "out_of_sign": false,
-          "positions": {
-            "saturn": {
-              "lon_deg": 7.57,
-              "sign": "Aries",
-              "speed_deg_per_day": -0.008
-            },
-            "sun": {
-              "lon_deg": 253.48,
-              "sign": "Sagittarius",
-              "speed_deg_per_day": 1.016
-            }
-          },
-          "importance_score": 0.017,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Saturn △ Sun — Harmony Flow",
-            "subtitle": "Saturn in Aries △ Sun in Sagittarius — orb 5.9° (separating)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        },
-        {
-          "body1": "uranus",
-          "body2": "venus",
-          "aspect_name": "quincunx",
-          "family": "12th-harmonic",
-          "vibe": "neutral",
-          "ideal_angle_deg": 150.0,
-          "angle_measured_deg": 147.831,
-          "orb_deg": 2.169,
-          "phase": "applying",
-          "out_of_sign": true,
-          "positions": {
-            "uranus": {
-              "lon_deg": 62.88,
-              "sign": "Gemini",
-              "speed_deg_per_day": -0.041
-            },
-            "venus": {
-              "lon_deg": 210.71,
-              "sign": "Scorpio",
-              "speed_deg_per_day": 0.663
-            }
-          },
-          "importance_score": 0.27,
-          "card": {
-            "state": "unmatched",
-            "rule_id": "dev.aspect.unmatched",
-            "title": "Uranus quincunx Venus",
-            "subtitle": "Uranus in Gemini quincunx Venus in Scorpio — orb 2.2° (applying)",
-            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
-            "echoes": []
-          }
-        }
-      ],
-      "moon_anchor_card": {
-        "state": "moon_anchor",
-        "rule_id": "meta.moon.anchor",
-        "title": "Waning Crescent (Anchor)",
-        "subtitle": null,
-        "future_theme": "Collective mood anchor. 📜 No echoes linked today. Focus on the present lunation tone.",
-        "echoes": []
-      },
-      "countdown_new_card": {
-        "state": "countdown",
-        "rule_id": "rule.lunation.new.sagittarius",
-        "title": "Next New Moon in 3 days — Sagittarius New Moon",
-        "subtitle": "Exact on Dec 9, 2026",
-        "future_theme": "Kick off study, travel, legal, or publishing tracks.",
-        "echoes": [
-          {
-            "id": "echo.age_of_exploration.1500s",
-            "year": "1500s",
-            "event": "Age of Exploration",
-            "blurb": "Maritime expansion and empirical inquiry reshape maps, trade, and knowledge."
-          },
-          {
-            "id": "echo.space.moon_landing.1969",
-            "year": "1969",
-            "event": "Moon Landing",
-            "blurb": "Historic space achievement."
-          }
-        ],
-        "estimated": false,
-        "event_date": "2026-12-09"
-      },
-      "countdown_full_card": {
-        "state": "countdown",
-        "rule_id": "rule.lunation.full.cancer",
-        "title": "Next Full Moon in 18 days — Cancer Full Moon",
-        "subtitle": "Exact on Dec 24, 2026",
-        "future_theme": "Home, food, and care systems come into focus. Nurture what truly supports you.",
-        "echoes": [
-          {
-            "id": "echo.us.new_deal.1933",
-            "year": "1933–1939",
-            "event": "The New Deal",
-            "blurb": "Social safety nets and public works reshape the economy."
-          },
-          {
-            "id": "echo.public_health.sanitation.1800s",
-            "year": "1800s",
-            "event": "Modern sanitation movement",
-            "blurb": "Public health infrastructure, clean water, and urban reforms."
-          }
-        ],
-        "estimated": false,
-        "event_date": "2026-12-24"
-      },
-      "countdown_card": {
-        "state": "countdown",
-        "rule_id": "rule.lunation.new.sagittarius",
-        "title": "Next New Moon in 3 days — Sagittarius New Moon",
-        "subtitle": "Exact on Dec 9, 2026",
-        "future_theme": "Kick off study, travel, legal, or publishing tracks.",
-        "echoes": [
-          {
-            "id": "echo.age_of_exploration.1500s",
-            "year": "1500s",
-            "event": "Age of Exploration",
-            "blurb": "Maritime expansion and empirical inquiry reshape maps, trade, and knowledge."
-          },
-          {
-            "id": "echo.space.moon_landing.1969",
-            "year": "1969",
-            "event": "Moon Landing",
-            "blurb": "Historic space achievement."
-          }
-        ],
-        "estimated": false,
-        "event_date": "2026-12-09"
-      }
-    },
     {
       "date": "2026-12-07",
       "moon": {
@@ -4236,6 +3622,587 @@
         "estimated": false,
         "event_date": "2026-12-24"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "moon": {
+        "phase": "waxing crescent",
+        "sign": "Aquarius"
+      },
+      "aspects": [
+        {
+          "body1": "jupiter",
+          "body2": "uranus",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 84.051,
+          "orb_deg": 5.949,
+          "phase": "applying",
+          "out_of_sign": true,
+          "positions": {
+            "jupiter": {
+              "lon_deg": 146.65,
+              "sign": "Leo",
+              "speed_deg_per_day": -0.003
+            },
+            "uranus": {
+              "lon_deg": 62.59,
+              "sign": "Gemini",
+              "speed_deg_per_day": -0.04
+            }
+          },
+          "importance_score": 0.009,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Jupiter □ Uranus",
+            "subtitle": "Jupiter in Leo □ Uranus in Gemini — orb 5.9° (applying)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mars",
+          "body2": "mercury",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 94.22,
+          "orb_deg": 4.22,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mars": {
+              "lon_deg": 155.55,
+              "sign": "Virgo",
+              "speed_deg_per_day": 0.28
+            },
+            "mercury": {
+              "lon_deg": 249.77,
+              "sign": "Sagittarius",
+              "speed_deg_per_day": 1.539
+            }
+          },
+          "importance_score": 0.304,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mars □ Mercury",
+            "subtitle": "Mars in Virgo □ Mercury in Sagittarius — orb 4.2° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mars",
+          "body2": "moon",
+          "aspect_name": "quincunx",
+          "family": "12th-harmonic",
+          "vibe": "neutral",
+          "ideal_angle_deg": 150.0,
+          "angle_measured_deg": 147.403,
+          "orb_deg": 2.597,
+          "phase": "separating",
+          "out_of_sign": true,
+          "positions": {
+            "mars": {
+              "lon_deg": 155.55,
+              "sign": "Virgo",
+              "speed_deg_per_day": 0.28
+            },
+            "moon": {
+              "lon_deg": 302.95,
+              "sign": "Aquarius",
+              "speed_deg_per_day": 14.194
+            }
+          },
+          "importance_score": 0.155,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mars quincunx Moon",
+            "subtitle": "Mars in Virgo quincunx Moon in Aquarius — orb 2.6° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mars",
+          "body2": "saturn",
+          "aspect_name": "quincunx",
+          "family": "12th-harmonic",
+          "vibe": "neutral",
+          "ideal_angle_deg": 150.0,
+          "angle_measured_deg": 147.991,
+          "orb_deg": 2.009,
+          "phase": "applying",
+          "out_of_sign": true,
+          "positions": {
+            "mars": {
+              "lon_deg": 155.55,
+              "sign": "Virgo",
+              "speed_deg_per_day": 0.28
+            },
+            "saturn": {
+              "lon_deg": 7.56,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.005
+            }
+          },
+          "importance_score": 0.347,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mars quincunx Saturn",
+            "subtitle": "Mars in Virgo quincunx Saturn in Aries — orb 2.0° (applying)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mars",
+          "body2": "uranus",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 92.952,
+          "orb_deg": 2.952,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mars": {
+              "lon_deg": 155.55,
+              "sign": "Virgo",
+              "speed_deg_per_day": 0.28
+            },
+            "uranus": {
+              "lon_deg": 62.59,
+              "sign": "Gemini",
+              "speed_deg_per_day": -0.04
+            }
+          },
+          "importance_score": 0.508,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mars □ Uranus",
+            "subtitle": "Mars in Virgo □ Uranus in Gemini — orb 3.0° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mars",
+          "body2": "venus",
+          "aspect_name": "sextile",
+          "family": "6th-harmonic",
+          "vibe": "harmony",
+          "ideal_angle_deg": 60.0,
+          "angle_measured_deg": 60.306,
+          "orb_deg": 0.306,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mars": {
+              "lon_deg": 155.55,
+              "sign": "Virgo",
+              "speed_deg_per_day": 0.28
+            },
+            "venus": {
+              "lon_deg": 215.85,
+              "sign": "Scorpio",
+              "speed_deg_per_day": 0.785
+            }
+          },
+          "importance_score": 0.947,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mars ✶ Venus",
+            "subtitle": "Mars in Virgo ✶ Venus in Scorpio — orb 0.3° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mercury",
+          "body2": "saturn",
+          "aspect_name": "trine",
+          "family": "3rd-harmonic",
+          "vibe": "harmony",
+          "ideal_angle_deg": 120.0,
+          "angle_measured_deg": 117.789,
+          "orb_deg": 2.211,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mercury": {
+              "lon_deg": 249.77,
+              "sign": "Sagittarius",
+              "speed_deg_per_day": 1.539
+            },
+            "saturn": {
+              "lon_deg": 7.56,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.005
+            }
+          },
+          "importance_score": 0.647,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mercury △ Saturn — Harmony Flow",
+            "subtitle": "Mercury in Sagittarius △ Saturn in Aries — orb 2.2° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "mercury",
+          "body2": "uranus",
+          "aspect_name": "opposition",
+          "family": "2nd-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 180.0,
+          "angle_measured_deg": 172.828,
+          "orb_deg": 7.172,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mercury": {
+              "lon_deg": 249.77,
+              "sign": "Sagittarius",
+              "speed_deg_per_day": 1.539
+            },
+            "uranus": {
+              "lon_deg": 62.59,
+              "sign": "Gemini",
+              "speed_deg_per_day": -0.04
+            }
+          },
+          "importance_score": 0.101,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Mercury ☍ Uranus",
+            "subtitle": "Mercury in Sagittarius ☍ Uranus in Gemini — orb 7.2° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "moon",
+          "body2": "neptune",
+          "aspect_name": "sextile",
+          "family": "6th-harmonic",
+          "vibe": "harmony",
+          "ideal_angle_deg": 60.0,
+          "angle_measured_deg": 58.284,
+          "orb_deg": 1.716,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "moon": {
+              "lon_deg": 302.95,
+              "sign": "Aquarius",
+              "speed_deg_per_day": 14.194
+            },
+            "neptune": {
+              "lon_deg": 1.23,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.0
+            }
+          },
+          "importance_score": 0.628,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Moon ✶ Neptune",
+            "subtitle": "Moon in Aquarius ✶ Neptune in Aries — orb 1.7° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "moon",
+          "body2": "uranus",
+          "aspect_name": "trine",
+          "family": "3rd-harmonic",
+          "vibe": "harmony",
+          "ideal_angle_deg": 120.0,
+          "angle_measured_deg": 119.645,
+          "orb_deg": 0.355,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "moon": {
+              "lon_deg": 302.95,
+              "sign": "Aquarius",
+              "speed_deg_per_day": 14.194
+            },
+            "uranus": {
+              "lon_deg": 62.59,
+              "sign": "Gemini",
+              "speed_deg_per_day": -0.04
+            }
+          },
+          "importance_score": 1.0,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Moon △ Uranus — Harmony Flow",
+            "subtitle": "Moon in Aquarius △ Uranus in Gemini — orb 0.4° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "moon",
+          "body2": "venus",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 87.097,
+          "orb_deg": 2.903,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "moon": {
+              "lon_deg": 302.95,
+              "sign": "Aquarius",
+              "speed_deg_per_day": 14.194
+            },
+            "venus": {
+              "lon_deg": 215.85,
+              "sign": "Scorpio",
+              "speed_deg_per_day": 0.785
+            }
+          },
+          "importance_score": 0.581,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Moon □ Venus",
+            "subtitle": "Moon in Aquarius □ Venus in Scorpio — orb 2.9° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "neptune",
+          "body2": "saturn",
+          "aspect_name": "conjunction",
+          "family": "1st-harmonic",
+          "vibe": "neutral",
+          "ideal_angle_deg": 0.0,
+          "angle_measured_deg": 6.322,
+          "orb_deg": 6.322,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "neptune": {
+              "lon_deg": 1.23,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.0
+            },
+            "saturn": {
+              "lon_deg": 7.56,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.005
+            }
+          },
+          "importance_score": 0.21,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Neptune ☌ Saturn",
+            "subtitle": "Neptune in Aries ☌ Saturn in Aries — orb 6.3° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "neptune",
+          "body2": "uranus",
+          "aspect_name": "sextile",
+          "family": "6th-harmonic",
+          "vibe": "harmony",
+          "ideal_angle_deg": 60.0,
+          "angle_measured_deg": 61.361,
+          "orb_deg": 1.361,
+          "phase": "applying",
+          "out_of_sign": false,
+          "positions": {
+            "neptune": {
+              "lon_deg": 1.23,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.0
+            },
+            "uranus": {
+              "lon_deg": 62.59,
+              "sign": "Gemini",
+              "speed_deg_per_day": -0.04
+            }
+          },
+          "importance_score": 0.627,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Neptune ✶ Uranus",
+            "subtitle": "Neptune in Aries ✶ Uranus in Gemini — orb 1.4° (applying)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "saturn",
+          "body2": "venus",
+          "aspect_name": "quincunx",
+          "family": "12th-harmonic",
+          "vibe": "neutral",
+          "ideal_angle_deg": 150.0,
+          "angle_measured_deg": 151.703,
+          "orb_deg": 1.703,
+          "phase": "applying",
+          "out_of_sign": true,
+          "positions": {
+            "saturn": {
+              "lon_deg": 7.56,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.005
+            },
+            "venus": {
+              "lon_deg": 215.85,
+              "sign": "Scorpio",
+              "speed_deg_per_day": 0.785
+            }
+          },
+          "importance_score": 0.443,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Saturn quincunx Venus",
+            "subtitle": "Saturn in Aries quincunx Venus in Scorpio — orb 1.7° (applying)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        },
+        {
+          "body1": "sun",
+          "body2": "venus",
+          "aspect_name": "semi-square",
+          "family": "8th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 45.0,
+          "angle_measured_deg": 44.745,
+          "orb_deg": 0.255,
+          "phase": "separating",
+          "out_of_sign": true,
+          "positions": {
+            "sun": {
+              "lon_deg": 260.6,
+              "sign": "Sagittarius",
+              "speed_deg_per_day": 1.017
+            },
+            "venus": {
+              "lon_deg": 215.85,
+              "sign": "Scorpio",
+              "speed_deg_per_day": 0.785
+            }
+          },
+          "importance_score": 0.981,
+          "card": {
+            "state": "unmatched",
+            "rule_id": "dev.aspect.unmatched",
+            "title": "Sun semi-square Venus",
+            "subtitle": "Sun in Sagittarius semi-square Venus in Scorpio — orb 0.3° (separating)",
+            "future_theme": "📜 No echoes linked for this aspect. Focus on the current geometry and vibe.",
+            "echoes": []
+          }
+        }
+      ],
+      "moon_anchor_card": {
+        "state": "moon_anchor",
+        "rule_id": "meta.moon.anchor",
+        "title": "Waxing Crescent (Anchor)",
+        "subtitle": null,
+        "future_theme": "Collective mood anchor. 📜 No echoes linked today. Focus on the present lunation tone.",
+        "echoes": []
+      },
+      "countdown_new_card": {
+        "state": "countdown",
+        "rule_id": "rule.lunation.new.any",
+        "title": "Next New Moon in 25 days — New Moon",
+        "subtitle": "Exact on Jan 7, 2027",
+        "future_theme": "Reset and seed time. Clarify intention; start small, iterate, and grow.",
+        "echoes": [
+          {
+            "id": "echo.eu.enlightenment.1600-1700s",
+            "year": "1600s–1700s",
+            "event": "The Enlightenment",
+            "blurb": "Reason, rights, new philosophies."
+          },
+          {
+            "id": "echo.renaissance.begins.1400s",
+            "year": "1400s",
+            "event": "Renaissance dawns",
+            "blurb": "Humanist arts and science revive across Europe; new civic ideals."
+          }
+        ],
+        "estimated": false,
+        "event_date": "2027-01-07"
+      },
+      "countdown_full_card": {
+        "state": "countdown",
+        "rule_id": "rule.lunation.full.cancer",
+        "title": "Next Full Moon in 11 days — Cancer Full Moon",
+        "subtitle": "Exact on Dec 24, 2026",
+        "future_theme": "Home, food, and care systems come into focus. Nurture what truly supports you.",
+        "echoes": [
+          {
+            "id": "echo.us.new_deal.1933",
+            "year": "1933–1939",
+            "event": "The New Deal",
+            "blurb": "Social safety nets and public works reshape the economy."
+          },
+          {
+            "id": "echo.public_health.sanitation.1800s",
+            "year": "1800s",
+            "event": "Modern sanitation movement",
+            "blurb": "Public health infrastructure, clean water, and urban reforms."
+          }
+        ],
+        "estimated": false,
+        "event_date": "2026-12-24"
+      },
+      "countdown_card": {
+        "state": "countdown",
+        "rule_id": "rule.lunation.full.cancer",
+        "title": "Next Full Moon in 11 days — Cancer Full Moon",
+        "subtitle": "Exact on Dec 24, 2026",
+        "future_theme": "Home, food, and care systems come into focus. Nurture what truly supports you.",
+        "echoes": [
+          {
+            "id": "echo.us.new_deal.1933",
+            "year": "1933–1939",
+            "event": "The New Deal",
+            "blurb": "Social safety nets and public works reshape the economy."
+          },
+          {
+            "id": "echo.public_health.sanitation.1800s",
+            "year": "1800s",
+            "event": "Modern sanitation movement",
+            "blurb": "Public health infrastructure, clean water, and urban reforms."
+          }
+        ],
+        "estimated": false,
+        "event_date": "2026-12-24"
+      }
     }
   ],
   "meta": {
@@ -4243,7 +4210,7 @@
       "phase": "new",
       "kind": "new",
       "date": "2026-12-09",
-      "days_out": 3,
+      "days_out": 2,
       "sign": "Sagittarius",
       "title": "Sagittarius New Moon → Dec 9, 2026",
       "future_theme": "Kick off study, travel, legal, or publishing tracks.",
@@ -4268,7 +4235,7 @@
       "phase": "full",
       "kind": "full",
       "date": "2026-12-24",
-      "days_out": 18,
+      "days_out": 17,
       "sign": "Cancer",
       "title": "Cancer Full Moon → Dec 24, 2026",
       "future_theme": "Home, food, and care systems come into focus. Nurture what truly supports you.",
@@ -4293,7 +4260,7 @@
       "phase": "new",
       "kind": "new",
       "date": "2026-12-09",
-      "days_out": 3,
+      "days_out": 2,
       "sign": "Sagittarius",
       "title": "Sagittarius New Moon → Dec 9, 2026",
       "future_theme": "Kick off study, travel, legal, or publishing tracks.",
