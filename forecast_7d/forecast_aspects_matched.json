@@ -1,14 +1,10 @@
 {
-  "generated_utc": "2026-12-20T10:41:06Z",
+  "generated_utc": "2026-12-21T12:48:54Z",
   "window": {
-    "start": "2026-12-20",
+    "start": "2026-12-21",
     "days": 7
   },
   "days": [
-    {
-      "date": "2026-12-20",
-      "aspects": []
-    },
     {
       "date": "2026-12-21",
       "aspects": []
@@ -32,6 +28,103 @@
     {
       "date": "2026-12-26",
       "aspects": []
+    },
+    {
+      "date": "2026-12-27",
+      "aspects": [
+        {
+          "body1": "mercury",
+          "body2": "neptune",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 89.724,
+          "orb_deg": 0.276,
+          "phase": "separating",
+          "out_of_sign": false,
+          "positions": {
+            "mercury": {
+              "lon_deg": 271.57,
+              "sign": "Capricorn",
+              "speed_deg_per_day": 1.58
+            },
+            "neptune": {
+              "lon_deg": 1.29,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.009
+            }
+          },
+          "importance_score": 0.93,
+          "card": {
+            "state": "matched",
+            "rule_id": "dev.mercury.square.neptune.any",
+            "title": "Mercury □ Neptune — Signals vs. Noise",
+            "subtitle": "Mercury in Capricorn □ Neptune in Aries — orb 0.3° (separating)",
+            "future_theme": "Hype, rumors, and dream logic. Verify sources; protect attention and boundaries.",
+            "echoes": [
+              {
+                "id": "echo.tech.printing_press.1440s",
+                "year": "1440s",
+                "event": "Gutenberg’s Printing Press",
+                "blurb": "Knowledge revolution."
+              },
+              {
+                "id": "echo.tech.internet_takeoff.1993",
+                "year": "1993",
+                "event": "Commercial Internet takes off",
+                "blurb": "Web and global networks scale into daily life; Uranus–Neptune era."
+              }
+            ]
+          }
+        },
+        {
+          "body1": "saturn",
+          "body2": "sun",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 92.939,
+          "orb_deg": 2.939,
+          "phase": "applying",
+          "out_of_sign": false,
+          "positions": {
+            "saturn": {
+              "lon_deg": 7.78,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.03
+            },
+            "sun": {
+              "lon_deg": 274.85,
+              "sign": "Capricorn",
+              "speed_deg_per_day": 1.019
+            }
+          },
+          "importance_score": 0.587,
+          "card": {
+            "state": "matched",
+            "rule_id": "dev.sun-saturn-square.any-sign",
+            "title": "Sun □ Saturn — Pressure Test",
+            "subtitle": "Saturn in Aries □ Sun in Capricorn — orb 2.9° (applying)",
+            "future_theme": "Deadlines, accountability, and structural reality-checks. Trim excess; strengthen the frame.",
+            "echoes": [
+              {
+                "id": "echo.eu.congress_vienna.1815",
+                "year": "1815",
+                "event": "Congress of Vienna",
+                "blurb": "Redraws Europe after Napoleon."
+              },
+              {
+                "id": "echo.finance.gfc.2008",
+                "year": "2008",
+                "event": "Global Financial Crisis",
+                "blurb": "Severe worldwide downturn."
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
