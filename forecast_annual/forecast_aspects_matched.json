@@ -1,14 +1,10 @@
 {
-  "generated_utc": "2026-12-22T12:30:59Z",
+  "generated_utc": "2026-12-23T12:05:52Z",
   "window": {
-    "start": "2026-12-22",
+    "start": "2026-12-23",
     "days": 366
   },
   "days": [
-    {
-      "date": "2026-12-22",
-      "aspects": []
-    },
     {
       "date": "2026-12-23",
       "aspects": []
@@ -175,7 +171,54 @@
     },
     {
       "date": "2026-12-29",
-      "aspects": []
+      "aspects": [
+        {
+          "body1": "saturn",
+          "body2": "sun",
+          "aspect_name": "square",
+          "family": "4th-harmonic",
+          "vibe": "tension",
+          "ideal_angle_deg": 90.0,
+          "angle_measured_deg": 90.963,
+          "orb_deg": 0.963,
+          "phase": "applying",
+          "out_of_sign": false,
+          "positions": {
+            "saturn": {
+              "lon_deg": 7.85,
+              "sign": "Aries",
+              "speed_deg_per_day": 0.034
+            },
+            "sun": {
+              "lon_deg": 276.88,
+              "sign": "Capricorn",
+              "speed_deg_per_day": 1.019
+            }
+          },
+          "importance_score": 0.965,
+          "card": {
+            "state": "matched",
+            "rule_id": "dev.sun-saturn-square.any-sign",
+            "title": "Sun □ Saturn — Pressure Test",
+            "subtitle": "Saturn in Aries □ Sun in Capricorn — orb 1.0° (applying)",
+            "future_theme": "Deadlines, accountability, and structural reality-checks. Trim excess; strengthen the frame.",
+            "echoes": [
+              {
+                "id": "echo.eu.congress_vienna.1815",
+                "year": "1815",
+                "event": "Congress of Vienna",
+                "blurb": "Redraws Europe after Napoleon."
+              },
+              {
+                "id": "echo.finance.gfc.2008",
+                "year": "2008",
+                "event": "Global Financial Crisis",
+                "blurb": "Severe worldwide downturn."
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "date": "2026-12-30",
@@ -1607,6 +1650,10 @@
     },
     {
       "date": "2027-12-22",
+      "aspects": []
+    },
+    {
+      "date": "2027-12-23",
       "aspects": []
     }
   ]
